@@ -4,7 +4,7 @@
 
 **We build your ideas.** End-to-end IoT engineering studio based in Seville, Spain.
 
-We take connected products from idea to production: the electronics, the firmware running on them and the cloud that brings their data to life.
+**We design, build and grow your IoT product**: the electronics, the firmware running on them and the cloud that brings their data to life.
 
 ## What we do
 
@@ -17,7 +17,9 @@ Our team comes from safety-critical software in the automotive and aerospace ind
 
 ## How we work
 
-Idea → Prototype → Validation → Product
+**Design → Build → Grow**
+
+We take your idea all the way to a finished product, and we keep working with you as it evolves.
 
 ## Get in touch
 
